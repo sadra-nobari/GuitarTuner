@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=guitartuner
+Exec=guitartuner
+Icon=io.github.sadranobari.GuitarTuner
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true
